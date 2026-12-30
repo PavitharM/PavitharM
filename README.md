@@ -1,4 +1,4 @@
-<h1><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/name-static.svg"><img src="assets/name.svg" width="100%" alt="Pavithar M — Software Engineering Undergraduate"></picture></h1>
+<h1><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/name-static.svg"><img src="assets/name-v2.svg" width="100%" alt="Pavithar M — Software Engineering Undergraduate"></picture></h1>
 
 **Hi, I’m Pavithar.** I study software engineering at [Sabaragamuwa University of Sri Lanka](https://www.sab.ac.lk/). I build web and mobile apps, from an [offline reader](https://github.com/PavitharM/PageMyna) for three languages to a [legal platform](https://github.com/PavitharM/LawLink_Consulatation) that connects clients with lawyers. I also explore wearable technology through [ElderGuard AI](https://github.com/PavitharM/ElderCare_Ai).
 
@@ -9,9 +9,9 @@
 <p>
 <picture>
   <source media="(max-width: 760px) and (prefers-reduced-motion: reduce)" srcset="assets/stack-mobile-static.svg">
-  <source media="(max-width: 760px)" srcset="assets/stack-mobile.svg">
+  <source media="(max-width: 760px)" srcset="assets/stack-mobile-v2.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/stack-static.svg">
-  <img width="100%" src="assets/stack.svg" alt="JavaScript, TypeScript, React, Tailwind, Flutter, Expo, Python, Node.js, Express, FastAPI, MySQL, SQLite, VS Code, Vite, npm, ESLint, pytest, PlatformIO, Git, GitHub, Docker, Linux, Vercel, Cloudflare Pages">
+  <img width="100%" src="assets/stack-v2.svg" alt="JavaScript, TypeScript, React, Tailwind, Flutter, Expo, Python, Node.js, Express, FastAPI, MySQL, SQLite, VS Code, Vite, npm, ESLint, pytest, PlatformIO, Git, GitHub, Docker, Linux, Vercel, Cloudflare Pages">
 </picture>
 </p>
 
@@ -20,14 +20,14 @@
 <details name="commit-view" open>
 <summary><strong>Line chart</strong> · Commits by month</summary>
 
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-static.svg"><img width="100%" src="assets/activity.svg" alt="Monthly commits from July 1 to December 28, 2026. July 10, August 2, September 0, October 1, November 28, December 35. Total 76."></picture></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-static.svg"><img width="100%" src="assets/activity-v2.svg" alt="Monthly commits from July 1 to December 28, 2026. July 10, August 2, September 0, October 1, November 28, December 35. Total 76."></picture></p>
 
 </details>
 
 <details name="commit-view">
 <summary><strong>Pie chart</strong> · Share by repository</summary>
 
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/share-static.svg"><img width="100%" src="assets/share.svg" alt="Share of 76 commits from July 1 to December 28, 2026. LawLink 44 (57.9%), PageMyna 30 (39.5%), ElderGuard AI 2 (2.6%)."></picture></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/share-static.svg"><img width="100%" src="assets/share-v2.svg" alt="Share of 76 commits from July 1 to December 28, 2026. LawLink 44 (57.9%), PageMyna 30 (39.5%), ElderGuard AI 2 (2.6%)."></picture></p>
 
 </details>
 
