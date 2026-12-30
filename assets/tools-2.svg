@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="376" height="46" viewBox="0 0 376 46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" role="img">
+<title>ESLint, pytest, PlatformIO</title>
+<style>
+@media (prefers-reduced-motion: no-preference){@keyframes lift{0%,18%,100%{transform:translateY(0)}8%{transform:translateY(-2px)}} @keyframes accent{0%,19%,100%{opacity:0}8%{opacity:.92}}.m0{animation:lift 7.8s ease-in-out -6.5s infinite}.a0{animation:accent 7.8s ease-in-out -6.5s infinite}.m1{animation:lift 7.8s ease-in-out -5.199999999999999s infinite}.a1{animation:accent 7.8s ease-in-out -5.199999999999999s infinite}.m2{animation:lift 7.8s ease-in-out -3.8999999999999995s infinite}.a2{animation:accent 7.8s ease-in-out -3.8999999999999995s infinite}}
+</style>
+<g transform="translate(2 3)">
+ <rect width="120" height="40" rx="7" fill="#161e2a" stroke="#334153"/>
+ <rect class="a0" width="120" height="40" rx="7" fill="#af98ff" fill-opacity=".075" stroke="#af98ff" opacity="0"/>
+ <g transform="translate(10 10) scale(.83333)" fill="#af98ff"><g class="m0"><path d="M7.257 9.132L11.816 6.5a.369.369 0 0 1 .368 0l4.559 2.632a.369.369 0 0 1 .184.32v5.263a.37.37 0 0 1-.184.319l-4.559 2.632a.369.369 0 0 1-.368 0l-4.559-2.632a.369.369 0 0 1-.184-.32V9.452a.37.37 0 0 1 .184-.32M23.852 11.53l-5.446-9.475c-.198-.343-.564-.596-.96-.596H6.555c-.396 0-.762.253-.96.596L.149 11.509a1.127 1.127 0 0 0 0 1.117l5.447 9.398c.197.342.563.517.959.517h10.893c.395 0 .76-.17.959-.512l5.446-9.413a1.069 1.069 0 0 0 0-1.086m-4.51 4.556a.4.4 0 0 1-.204.338L12.2 20.426a.395.395 0 0 1-.392 0l-6.943-4.002a.4.4 0 0 1-.205-.338V8.08c0-.14.083-.269.204-.338L11.8 3.74c.12-.07.272-.07.392 0l6.943 4.003a.4.4 0 0 1 .206.338z"/></g></g>
+ <text x="38" y="25" font-size="14" font-weight="500" fill="#f0f5ff">ESLint</text>
+</g>
+<g transform="translate(128 3)">
+ <rect width="120" height="40" rx="7" fill="#161e2a" stroke="#334153"/>
+ <rect class="a1" width="120" height="40" rx="7" fill="#74bdfd" fill-opacity=".075" stroke="#74bdfd" opacity="0"/>
+ <g transform="translate(10 10) scale(.83333)" fill="#74bdfd"><g class="m1"><path d="M2.6152 0v.8867h3.8399V0zm5.0215 0v.8867h3.8418V0zm4.957 0v.8867h3.8418V0zm4.9356 0v.8867h3.8418V0zM2.4473 1.8945a.935.935 0 0 0-.9356.9356c0 .517.4185.9375.9356.9375h19.1054c.5171 0 .9356-.4204.9356-.9375a.935.935 0 0 0-.9356-.9356zm.168 2.8477V24H6.455V4.7422zm5.0214 0V20.543h3.8418V4.7422zm4.957 0V15.291h3.8497V4.7422zm4.9356 0v6.4941h3.8418V4.7422z"/></g></g>
+ <text x="38" y="25" font-size="14" font-weight="500" fill="#f0f5ff">pytest</text>
+</g>
+<g transform="translate(254 3)">
+ <rect width="120" height="40" rx="7" fill="#161e2a" stroke="#334153"/>
+ <rect class="a2" width="120" height="40" rx="7" fill="#ffa04e" fill-opacity=".075" stroke="#ffa04e" opacity="0"/>
+ <g transform="translate(10 10) scale(.83333)" fill="#ffa04e"><g class="m2"><path d="M12 23.992c1.25.211 7.051-3.743 9.113-8.217.253-.686.61-1.198.746-2.5.21-2.016-.41-3.912-1.59-5.419-.987-1.163-2.305-2.004-3.88-2.532l.683-2.583a1.371 1.371 0 1 0-.76-.189L15.64 5.1c-1.109-.288-2.328-.437-3.64-.444m5.978 11.667c-1.548 1.346-2.525 1.488-3.045 1.467-.274-.034-.75-.558-.919-1.104-.188-.612-.28-1.282-.273-2.2-.199-2.476 1.465-5.624 3.937-6.041 1.003-.186 2.39.493 2.889 2.088.506 1.422-.645 4.147-2.589 5.79zM12 4.656c-1.315.007-2.538.156-3.65.447l-.675-2.56A1.37 1.37 0 0 0 6.962 0a1.372 1.372 0 0 0-.044 2.742L7.6 5.328c-1.57.528-2.885 1.367-3.871 2.528-1.179 1.507-1.8 3.403-1.588 5.419.136 1.302.492 1.814.745 2.5 2.062 4.474 7.862 8.428 9.113 8.217m-1.507-9.507c.007.92-.086 1.589-.274 2.201-.167.546-.644 1.07-.918 1.104-.52.021-1.498-.121-3.045-1.467-1.944-1.643-3.095-4.368-2.589-5.79.5-1.595 1.886-2.274 2.889-2.088 2.471.417 4.136 3.565 3.937 6.04zm6.45-2.19a1.24 1.24 0 1 0 0 2.48 1.24 1.24 0 0 0 0-2.48zm.416 1.149a.325.325 0 1 1 0-.65.325.325 0 0 1 0 .65zM7.25 12.294a1.24 1.24 0 1 0 0 2.48 1.24 1.24 0 0 0 0-2.48zm-.418 1.15a.325.325 0 1 1 0-.65.325.325 0 0 1 0 .65z"/></g></g>
+ <text x="38" y="25" font-size="14" font-weight="500" fill="#f0f5ff">PlatformIO</text>
+</g>
+</svg>

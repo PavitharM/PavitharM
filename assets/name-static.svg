@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 256" width="1080" height="256" role="img" aria-labelledby="title">
+  <title id="title">Pavithar M · Software Engineering Undergraduate</title>
+  <defs>
+    <clipPath id="bound"><rect width="1080" height="256" rx="18"/></clipPath>
+    <linearGradient id="ink" x2="1" y2=".3">
+      <stop stop-color="#0e1725"/><stop offset=".63" stop-color="#111f33"/><stop offset="1" stop-color="#0e1d2c"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#2469b1" stop-opacity=".35"/><stop offset="1" stop-color="#173b61" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gridFade"><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".79" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient>
+    <mask id="fade"><rect width="1080" height="256" fill="url(#gridFade)"/></mask>
+    <pattern id="dots" width="24" height="24" x="5" y="8" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.15" fill="#a2c7ec" opacity=".3"/>
+    </pattern>
+    <linearGradient id="blue" x1=".05" y1="1" x2=".76" y2="0"><stop stop-color="#366cdf"/><stop offset=".55" stop-color="#609fff"/><stop offset="1" stop-color="#a5d4ff"/></linearGradient>
+    <linearGradient id="jade" x1="0" y1="1" x2="1" y2=".2"><stop stop-color="#458cfa"/><stop offset=".66" stop-color="#4ad1cc"/><stop offset="1" stop-color="#96f2d9"/></linearGradient>
+    <linearGradient id="rule"><stop stop-color="#609fff"/><stop offset="1" stop-color="#41cfb2"/></linearGradient>
+    <path id="cross" d="M-6 0H6M0 -6V6" stroke="#99cbff" stroke-width="1.3" opacity=".66"/>
+  </defs>
+  <g clip-path="url(#bound)">
+    <rect width="1080" height="256" fill="url(#ink)"/>
+    <ellipse cx="875" cy="127" rx="281" ry="250" fill="url(#haze)"/>
+    <g mask="url(#fade)">
+      <rect width="1080" height="256" fill="url(#dots)"/>
+      <path d="M472 72H1080 M472 184H1080 M746 256L800 0 M956 256L1010 0" fill="none" stroke="#70baff" stroke-opacity=".21"/>
+      <circle cx="878" cy="128" r="176" stroke="#81b5eb" stroke-opacity=".17" fill="none"/>
+      <circle cx="878" cy="128" r="129" stroke="#81b5eb" stroke-opacity=".25" stroke-dasharray="2 6" fill="none"/>
+      <use href="#cross" x="785" y="72"/><use href="#cross" x="995" y="72"/>
+      <use href="#cross" x="761" y="184"/><use href="#cross" x="971" y="184"/>
+    </g>
+    <g transform="translate(785 72) skewX(-12)">
+      <path fill="url(#blue)" fill-rule="evenodd" d="M0 112V0H60C86 0 99 16 99 40C99 63 83 79 59 79H28V112ZM28 24V55H58C68 55 72 48 72 40C72 31 67 24 58 24Z"/>
+      <path fill="url(#jade)" d="M83 112V81C101 70 107 57 107 39Q107 13 89 0H122L151 46L180 0H210V112H182V44L152 90H149L111 35V112Z"/>
+    </g>
+    <g font-family="Helvetica Neue,Arial,sans-serif">
+<g transform="translate(53 34) scale(.955)"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="#eef7ff" stroke-width="6.6" d="M65 24 C51 57 37 97 28 122"/>
+<path stroke="#eef7ff" stroke-width="4.6" d="M7 47 C-4 27 56 -3 98 9 C143 22 104 66 52 71 C37 72 35 68 46 63"/>
+<path stroke="#eef7ff" stroke-width="5.1" d="M131 72 C131 51 102 63 90 85 C76 110 89 121 108 102 C119 91 127 76 133 65"/>
+<path stroke="#eef7ff" stroke-width="5.9" d="M133 65 C127 80 109 119 132 108 C143 103 152 82 160 69"/>
+<path stroke="#eef7ff" stroke-width="5.9" d="M160 69 C155 81 151 111 160 111 C173 111 202 67 193 61 C188 57 185 74 193 78 C201 83 216 74 223 68"/>
+<path stroke="#eef7ff" stroke-width="5.9" d="M223 68 C212 89 202 119 222 108 C234 101 245 86 254 74"/>
+<path stroke="#eef7ff" stroke-width="7.5" d="M234 43 C233 45 232 47 231 48"/>
+<path stroke="#eef7ff" stroke-width="5.6" d="M277 20 C262 53 226 126 256 109 C270 101 281 84 286 82"/>
+<path stroke="#eef7ff" stroke-width="3.6" d="M235 61 C248 56 276 54 292 53"/>
+<path stroke="#eef7ff" stroke-width="5.2" d="M286 82 C316 55 345 7 329 8 C312 8 296 57 277 111"/>
+<path stroke="#eef7ff" stroke-width="5.6" d="M277 111 C292 85 318 49 325 64 C330 72 304 118 326 108 C337 104 345 90 355 78"/>
+<path stroke="#eef7ff" stroke-width="5" d="M390 71 C388 50 356 66 348 91 C339 119 359 114 374 92 C382 81 387 73 392 63"/>
+<path stroke="#eef7ff" stroke-width="5.9" d="M392 63 C382 87 367 124 397 104 C410 95 428 58 420 58 C411 57 408 75 420 75"/>
+<path stroke="#eef7ff" stroke-width="5.2" d="M420 75 C433 74 443 61 448 67 C452 72 424 115 450 107 C465 102 480 88 492 77"/>
+<path stroke="#eef7ff" stroke-width="5.8" d="M485 113 C496 87 534 9 545 10 C554 13 527 89 528 105 C550 73 597 11 610 8 C621 5 565 116 597 112 C613 110 630 91 641 84"/>
+<path stroke="#5ce0d0" stroke-width="3.5" d="M488 136 C523 125 590 118 648 120"/>
+</g></g>
+      <text x="57" y="211" font-size="32" font-weight="400" letter-spacing=".1" fill="#c0d5ee">Software Engineering Undergraduate</text>
+    </g>
+    <rect x=".75" y=".75" width="1078.5" height="254.5" rx="17.5" stroke="#36516d" stroke-opacity=".7" stroke-width="1.5" fill="none"/>
+  </g>
+</svg>

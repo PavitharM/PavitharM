@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 256" width="1080" height="256" role="img" aria-labelledby="title">
+  <title id="title">Pavithar M · Software Engineering Undergraduate</title>
+  <style>@media(prefers-reduced-motion:no-preference){.s0{stroke-dasharray:113 113;animation:draw0 10s linear infinite}
+@keyframes draw0{0%,1.6%{stroke-dashoffset:113} 3.21%,100%{stroke-dashoffset:0}}
+.s1{stroke-dasharray:256 256;animation:draw1 10s linear infinite}
+@keyframes draw1{0%,4.28%{stroke-dashoffset:256} 7.67%,100%{stroke-dashoffset:0}}
+.s2{stroke-dasharray:162 162;animation:draw2 10s linear infinite}
+@keyframes draw2{0%,8.78%{stroke-dashoffset:162} 11%,100%{stroke-dashoffset:0}}
+.s3{stroke-dasharray:114 114;animation:draw3 10s linear infinite}
+@keyframes draw3{0%,11%{stroke-dashoffset:114} 12.62%,100%{stroke-dashoffset:0}}
+.s4{stroke-dasharray:174 174;animation:draw4 10s linear infinite}
+@keyframes draw4{0%,12.62%{stroke-dashoffset:174} 14.98%,100%{stroke-dashoffset:0}}
+.s5{stroke-dasharray:110 110;animation:draw5 10s linear infinite}
+@keyframes draw5{0%,14.98%{stroke-dashoffset:110} 16.56%,100%{stroke-dashoffset:0}}
+.s6{stroke-dasharray:14 14;animation:draw6 10s linear infinite}
+@keyframes draw6{0%,17.41%{stroke-dashoffset:14} 17.79%,100%{stroke-dashoffset:0}}
+.s7{stroke-dasharray:157 157;animation:draw7 10s linear infinite}
+@keyframes draw7{0%,18.74%{stroke-dashoffset:157} 20.89%,100%{stroke-dashoffset:0}}
+.s8{stroke-dasharray:66 66;animation:draw8 10s linear infinite}
+@keyframes draw8{0%,21.84%{stroke-dashoffset:66} 22.87%,100%{stroke-dashoffset:0}}
+.s9{stroke-dasharray:220 220;animation:draw9 10s linear infinite}
+@keyframes draw9{0%,23.68%{stroke-dashoffset:220} 26.62%,100%{stroke-dashoffset:0}}
+.s10{stroke-dasharray:179 179;animation:draw10 10s linear infinite}
+@keyframes draw10{0%,26.62%{stroke-dashoffset:179} 29.05%,100%{stroke-dashoffset:0}}
+.s11{stroke-dasharray:157 157;animation:draw11 10s linear infinite}
+@keyframes draw11{0%,29.89%{stroke-dashoffset:157} 32.05%,100%{stroke-dashoffset:0}}
+.s12{stroke-dasharray:155 155;animation:draw12 10s linear infinite}
+@keyframes draw12{0%,32.05%{stroke-dashoffset:155} 34.18%,100%{stroke-dashoffset:0}}
+.s13{stroke-dasharray:143 143;animation:draw13 10s linear infinite}
+@keyframes draw13{0%,34.18%{stroke-dashoffset:143} 36.16%,100%{stroke-dashoffset:0}}
+.s14{stroke-dasharray:522 522;animation:draw14 10s linear infinite}
+@keyframes draw14{0%,37.01%{stroke-dashoffset:522} 43.7%,100%{stroke-dashoffset:0}}
+.s15{stroke-dasharray:170 170;animation:draw15 10s linear infinite}
+@keyframes draw15{0%,45.21%{stroke-dashoffset:170} 47.53%,100%{stroke-dashoffset:0}}
+@keyframes nibTravel{1.6%{transform:translate(65px,24px)}
+1.83%{transform:translate(59.29px,37.83px)}
+2.06%{transform:translate(53.79px,51.75px)}
+2.29%{transform:translate(48.45px,65.74px)}
+2.52%{transform:translate(43.24px,79.76px)}
+2.75%{transform:translate(38.12px,93.83px)}
+2.98%{transform:translate(33.05px,107.91px)}
+3.21%{transform:translate(28px,122px)}
+3.75%{transform:translate(17.5px,73.5px)}
+4.28%{transform:translate(7px,47px)}
+4.51%{transform:translate(9.97px,31.78px)}
+4.73%{transform:translate(22.62px,21.26px)}
+4.96%{transform:translate(37.43px,13.98px)}
+5.19%{transform:translate(53.2px,9.1px)}
+5.41%{transform:translate(69.51px,6.55px)}
+5.64%{transform:translate(86.02px,6.72px)}
+5.86%{transform:translate(102.09px,10.35px)}
+6.09%{transform:translate(115.35px,19.76px)}
+6.32%{transform:translate(115.98px,35.56px)}
+6.54%{transform:translate(106.06px,48.63px)}
+6.77%{transform:translate(92.67px,58.26px)}
+6.99%{transform:translate(77.68px,65.18px)}
+7.22%{transform:translate(61.77px,69.58px)}
+7.44%{transform:translate(45.36px,71.09px)}
+7.67%{transform:translate(46px,63px)}
+8.23%{transform:translate(88.5px,56.5px)}
+8.78%{transform:translate(131px,72px)}
+9%{transform:translate(122.63px,61.11px)}
+9.23%{transform:translate(108.19px,65.72px)}
+9.45%{transform:translate(96.54px,75.69px)}
+9.67%{transform:translate(88.15px,88.54px)}
+9.89%{transform:translate(84.12px,103.26px)}
+10.11%{transform:translate(94.19px,111.18px)}
+10.34%{transform:translate(107.03px,102.95px)}
+10.56%{transform:translate(117.06px,91.31px)}
+10.78%{transform:translate(125.48px,78.43px)}
+11%{transform:translate(133px,65px)}
+11%{transform:translate(133px,65px)}
+11.23%{transform:translate(127.34px,78.93px)}
+11.47%{transform:translate(122.42px,93.15px)}
+11.7%{transform:translate(121.51px,107.87px)}
+11.93%{transform:translate(134.99px,106.23px)}
+12.16%{transform:translate(144.88px,95px)}
+12.39%{transform:translate(152.58px,82.08px)}
+12.62%{transform:translate(160px,69px)}
+12.62%{transform:translate(160px,69px)}
+12.86%{transform:translate(155.82px,84.95px)}
+13.09%{transform:translate(154.76px,101.4px)}
+13.33%{transform:translate(164.35px,109.75px)}
+13.57%{transform:translate(176.71px,98.93px)}
+13.8%{transform:translate(186.44px,85.6px)}
+14.04%{transform:translate(193.65px,70.78px)}
+14.27%{transform:translate(188.71px,63.51px)}
+14.51%{transform:translate(193.2px,78.12px)}
+14.75%{transform:translate(209.09px,76.82px)}
+14.98%{transform:translate(223px,68px)}
+14.98%{transform:translate(223px,68px)}
+15.21%{transform:translate(216.82px,81.13px)}
+15.43%{transform:translate(212px,94.81px)}
+15.66%{transform:translate(211.8px,108.93px)}
+15.88%{transform:translate(224.89px,106.15px)}
+16.11%{transform:translate(235.76px,96.57px)}
+16.33%{transform:translate(245.2px,85.55px)}
+16.56%{transform:translate(254px,74px)}
+16.98%{transform:translate(244px,47.5px)}
+17.41%{transform:translate(234px,43px)}
+17.6%{transform:translate(232.66px,45.6px)}
+17.79%{transform:translate(231px,48px)}
+18.26%{transform:translate(254px,23px)}
+18.74%{transform:translate(277px,20px)}
+18.95%{transform:translate(270.79px,33.5px)}
+19.17%{transform:translate(264.61px,47.01px)}
+19.38%{transform:translate(258.61px,60.6px)}
+19.6%{transform:translate(252.95px,74.34px)}
+19.81%{transform:translate(247.92px,88.32px)}
+20.03%{transform:translate(244.54px,102.76px)}
+20.24%{transform:translate(252.37px,110.75px)}
+20.46%{transform:translate(264.77px,102.67px)}
+20.68%{transform:translate(275.32px,92.23px)}
+20.89%{transform:translate(286px,82px)}
+21.37%{transform:translate(260.5px,60.5px)}
+21.84%{transform:translate(235px,61px)}
+22.05%{transform:translate(246.13px,57.98px)}
+22.25%{transform:translate(257.52px,56.11px)}
+22.46%{transform:translate(268.98px,54.79px)}
+22.66%{transform:translate(280.48px,53.79px)}
+22.87%{transform:translate(292px,53px)}
+23.28%{transform:translate(289px,56.5px)}
+23.68%{transform:translate(286px,82px)}
+23.91%{transform:translate(297.54px,70.57px)}
+24.14%{transform:translate(308.15px,58.26px)}
+24.36%{transform:translate(317.86px,45.23px)}
+24.59%{transform:translate(326.49px,31.47px)}
+24.81%{transform:translate(332.96px,16.61px)}
+25.04%{transform:translate(324.52px,9.11px)}
+25.26%{transform:translate(313.42px,20.73px)}
+25.49%{transform:translate(305.69px,35.02px)}
+25.72%{transform:translate(299.22px,49.92px)}
+25.94%{transform:translate(293.35px,65.07px)}
+26.17%{transform:translate(287.79px,80.34px)}
+26.39%{transform:translate(282.38px,95.67px)}
+26.62%{transform:translate(277px,111px)}
+26.62%{transform:translate(277px,111px)}
+26.84%{transform:translate(285.07px,97.77px)}
+27.06%{transform:translate(293.8px,84.96px)}
+27.28%{transform:translate(303.4px,72.8px)}
+27.5%{transform:translate(314.79px,62.37px)}
+27.72%{transform:translate(325.65px,67.26px)}
+27.94%{transform:translate(322.24px,82.34px)}
+28.16%{transform:translate(317.98px,97.24px)}
+28.38%{transform:translate(321.94px,109.32px)}
+28.61%{transform:translate(335.33px,101.92px)}
+28.83%{transform:translate(345.48px,90.23px)}
+29.05%{transform:translate(355px,78px)}
+29.47%{transform:translate(372.5px,63.5px)}
+29.89%{transform:translate(390px,71px)}
+30.11%{transform:translate(380.85px,61.3px)}
+30.33%{transform:translate(367.06px,66.15px)}
+30.54%{transform:translate(356.17px,76.13px)}
+30.76%{transform:translate(348.74px,88.9px)}
+30.97%{transform:translate(345.77px,103.34px)}
+31.19%{transform:translate(355.97px,109.13px)}
+31.4%{transform:translate(367.6px,100.08px)}
+31.62%{transform:translate(376.63px,88.33px)}
+31.83%{transform:translate(384.83px,75.98px)}
+32.05%{transform:translate(392px,63px)}
+32.05%{transform:translate(392px,63px)}
+32.28%{transform:translate(385.9px,78.13px)}
+32.52%{transform:translate(380.79px,93.62px)}
+32.76%{transform:translate(381.53px,109.09px)}
+33%{transform:translate(396.47px,104.35px)}
+33.23%{transform:translate(407.57px,92.5px)}
+33.47%{transform:translate(415.93px,78.51px)}
+33.71%{transform:translate(421.73px,63.31px)}
+33.94%{transform:translate(412.68px,63.47px)}
+34.18%{transform:translate(420px,75px)}
+34.18%{transform:translate(420px,75px)}
+34.4%{transform:translate(433.94px,70.07px)}
+34.62%{transform:translate(447.51px,66.49px)}
+34.84%{transform:translate(444.83px,80.55px)}
+35.06%{transform:translate(439.95px,94.62px)}
+35.28%{transform:translate(442.5px,107.75px)}
+35.5%{transform:translate(456.7px,104.2px)}
+35.72%{transform:translate(469.34px,96.34px)}
+35.94%{transform:translate(480.94px,86.98px)}
+36.16%{transform:translate(492px,77px)}
+36.58%{transform:translate(488.5px,84px)}
+37.01%{transform:translate(485px,113px)}
+37.24%{transform:translate(492.24px,96.84px)}
+37.47%{transform:translate(499.87px,80.85px)}
+37.7%{transform:translate(507.81px,65.02px)}
+37.93%{transform:translate(516.09px,49.37px)}
+38.16%{transform:translate(524.87px,33.98px)}
+38.39%{transform:translate(534.57px,19.18px)}
+38.63%{transform:translate(546.66px,12.84px)}
+38.86%{transform:translate(544.79px,30.38px)}
+39.09%{transform:translate(540.77px,47.63px)}
+39.32%{transform:translate(536.34px,64.77px)}
+39.55%{transform:translate(531.96px,81.93px)}
+39.78%{transform:translate(528.37px,99.27px)}
+40.01%{transform:translate(534.86px,95.2px)}
+40.24%{transform:translate(545.24px,80.85px)}
+40.47%{transform:translate(555.86px,66.68px)}
+40.7%{transform:translate(566.72px,52.68px)}
+40.93%{transform:translate(577.88px,38.93px)}
+41.16%{transform:translate(589.49px,25.56px)}
+41.39%{transform:translate(602.02px,13.06px)}
+41.62%{transform:translate(610.59px,15.12px)}
+41.86%{transform:translate(605.27px,32.01px)}
+42.09%{transform:translate(599.49px,48.75px)}
+42.32%{transform:translate(593.99px,65.58px)}
+42.55%{transform:translate(589.34px,82.67px)}
+42.78%{transform:translate(587px,100.18px)}
+43.01%{transform:translate(596.59px,112.04px)}
+43.24%{transform:translate(612.89px,105.52px)}
+43.47%{transform:translate(627.06px,94.91px)}
+43.7%{transform:translate(641px,84px)}
+44.46%{transform:translate(564.5px,99px)}
+45.21%{transform:translate(488px,136px)}
+45.44%{transform:translate(503.59px,131.83px)}
+45.67%{transform:translate(519.4px,128.62px)}
+45.91%{transform:translate(535.33px,126.05px)}
+46.14%{transform:translate(551.34px,123.99px)}
+46.37%{transform:translate(567.39px,122.36px)}
+46.6%{transform:translate(583.48px,121.13px)}
+46.83%{transform:translate(599.6px,120.26px)}
+47.06%{transform:translate(615.73px,119.77px)}
+47.29%{transform:translate(631.87px,119.67px)}
+47.53%{transform:translate(648px,120px)}}
+.pen{opacity:0;animation:nibTravel 10s linear infinite,showPen 10s linear infinite}
+@keyframes showPen{0%{opacity:0}1.55%,47.53%{opacity:1}49.93%,100%{opacity:0}}
+.ink{animation:cycle 10s ease infinite}
+@keyframes cycle{0%,94%{opacity:1}99.9%,100%{opacity:0}}
+.orbit{transform-origin:878px 128px;animation:turn 20s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+.logo{transform-origin:878px 128px;animation:breathe 10s ease-in-out infinite}
+@keyframes breathe{0%,42%,70%,100%{transform:scale(1)}56%{transform:scale(1.038)}}}</style>
+  <defs>
+    <clipPath id="bound"><rect width="1080" height="256" rx="18"/></clipPath>
+    <linearGradient id="ink" x2="1" y2=".3">
+      <stop stop-color="#0e1725"/><stop offset=".63" stop-color="#111f33"/><stop offset="1" stop-color="#0e1d2c"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#2469b1" stop-opacity=".35"/><stop offset="1" stop-color="#173b61" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gridFade"><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".79" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".5"/></linearGradient>
+    <mask id="fade"><rect width="1080" height="256" fill="url(#gridFade)"/></mask>
+    <pattern id="dots" width="24" height="24" x="5" y="8" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.15" fill="#a2c7ec" opacity=".3"/>
+    </pattern>
+    <linearGradient id="blue" x1=".05" y1="1" x2=".76" y2="0"><stop stop-color="#366cdf"/><stop offset=".55" stop-color="#609fff"/><stop offset="1" stop-color="#a5d4ff"/></linearGradient>
+    <linearGradient id="jade" x1="0" y1="1" x2="1" y2=".2"><stop stop-color="#458cfa"/><stop offset=".66" stop-color="#4ad1cc"/><stop offset="1" stop-color="#96f2d9"/></linearGradient>
+    <linearGradient id="rule"><stop stop-color="#609fff"/><stop offset="1" stop-color="#41cfb2"/></linearGradient>
+    <path id="cross" d="M-6 0H6M0 -6V6" stroke="#99cbff" stroke-width="1.3" opacity=".66"/>
+  </defs>
+  <g clip-path="url(#bound)">
+    <rect width="1080" height="256" fill="url(#ink)"/>
+    <ellipse cx="875" cy="127" rx="281" ry="250" fill="url(#haze)"/>
+    <g mask="url(#fade)">
+      <rect width="1080" height="256" fill="url(#dots)"/>
+      <path d="M472 72H1080 M472 184H1080 M746 256L800 0 M956 256L1010 0" fill="none" stroke="#70baff" stroke-opacity=".21"/>
+      <circle cx="878" cy="128" r="176" stroke="#81b5eb" stroke-opacity=".17" fill="none"/>
+      <circle cx="878" cy="128" r="129" stroke="#81b5eb" stroke-opacity=".25" stroke-dasharray="2 6" fill="none"/>
+      <g class="orbit"><circle cx="878" cy="128" r="129" stroke="#64b2fc" fill="none" stroke-width="1.6" stroke-dasharray="48 763" opacity=".74"/><circle cx="1007" cy="128" r="3.8" fill="#73e5d6"/><circle cx="749" cy="128" r="2.8" fill="#76b6ff"/></g>
+      <use href="#cross" x="785" y="72"/><use href="#cross" x="995" y="72"/>
+      <use href="#cross" x="761" y="184"/><use href="#cross" x="971" y="184"/>
+    </g>
+    <g class="logo"><g transform="translate(785 72) skewX(-12)">
+      <path fill="url(#blue)" fill-rule="evenodd" d="M0 112V0H60C86 0 99 16 99 40C99 63 83 79 59 79H28V112ZM28 24V55H58C68 55 72 48 72 40C72 31 67 24 58 24Z"/>
+      <path fill="url(#jade)" d="M83 112V81C101 70 107 57 107 39Q107 13 89 0H122L151 46L180 0H210V112H182V44L152 90H149L111 35V112Z"/>
+    </g>
+    </g><g font-family="Helvetica Neue,Arial,sans-serif">
+<g transform="translate(53 34) scale(.955)"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><g opacity=".17"><path stroke="#eef7ff" stroke-width="6.6" d="M65 24 C51 57 37 97 28 122"/>
+<path stroke="#eef7ff" stroke-width="4.6" d="M7 47 C-4 27 56 -3 98 9 C143 22 104 66 52 71 C37 72 35 68 46 63"/>
+<path stroke="#eef7ff" stroke-width="5.1" d="M131 72 C131 51 102 63 90 85 C76 110 89 121 108 102 C119 91 127 76 133 65"/>
+<path stroke="#eef7ff" stroke-width="5.9" d="M133 65 C127 80 109 119 132 108 C143 103 152 82 160 69"/>
+<path stroke="#eef7ff" stroke-width="5.9" d="M160 69 C155 81 151 111 160 111 C173 111 202 67 193 61 C188 57 185 74 193 78 C201 83 216 74 223 68"/>
+<path stroke="#eef7ff" stroke-width="5.9" d="M223 68 C212 89 202 119 222 108 C234 101 245 86 254 74"/>
+<path stroke="#eef7ff" stroke-width="7.5" d="M234 43 C233 45 232 47 231 48"/>
+<path stroke="#eef7ff" stroke-width="5.6" d="M277 20 C262 53 226 126 256 109 C270 101 281 84 286 82"/>
+<path stroke="#eef7ff" stroke-width="3.6" d="M235 61 C248 56 276 54 292 53"/>
+<path stroke="#eef7ff" stroke-width="5.2" d="M286 82 C316 55 345 7 329 8 C312 8 296 57 277 111"/>
+<path stroke="#eef7ff" stroke-width="5.6" d="M277 111 C292 85 318 49 325 64 C330 72 304 118 326 108 C337 104 345 90 355 78"/>
+<path stroke="#eef7ff" stroke-width="5" d="M390 71 C388 50 356 66 348 91 C339 119 359 114 374 92 C382 81 387 73 392 63"/>
+<path stroke="#eef7ff" stroke-width="5.9" d="M392 63 C382 87 367 124 397 104 C410 95 428 58 420 58 C411 57 408 75 420 75"/>
+<path stroke="#eef7ff" stroke-width="5.2" d="M420 75 C433 74 443 61 448 67 C452 72 424 115 450 107 C465 102 480 88 492 77"/>
+<path stroke="#eef7ff" stroke-width="5.8" d="M485 113 C496 87 534 9 545 10 C554 13 527 89 528 105 C550 73 597 11 610 8 C621 5 565 116 597 112 C613 110 630 91 641 84"/>
+<path stroke="#5ce0d0" stroke-width="3.5" d="M488 136 C523 125 590 118 648 120"/>
+</g><g class="ink"><path class="s0" stroke="#eef7ff" stroke-width="6.6" d="M65 24 C51 57 37 97 28 122"/>
+<path class="s1" stroke="#eef7ff" stroke-width="4.6" d="M7 47 C-4 27 56 -3 98 9 C143 22 104 66 52 71 C37 72 35 68 46 63"/>
+<path class="s2" stroke="#eef7ff" stroke-width="5.1" d="M131 72 C131 51 102 63 90 85 C76 110 89 121 108 102 C119 91 127 76 133 65"/>
+<path class="s3" stroke="#eef7ff" stroke-width="5.9" d="M133 65 C127 80 109 119 132 108 C143 103 152 82 160 69"/>
+<path class="s4" stroke="#eef7ff" stroke-width="5.9" d="M160 69 C155 81 151 111 160 111 C173 111 202 67 193 61 C188 57 185 74 193 78 C201 83 216 74 223 68"/>
+<path class="s5" stroke="#eef7ff" stroke-width="5.9" d="M223 68 C212 89 202 119 222 108 C234 101 245 86 254 74"/>
+<path class="s6" stroke="#eef7ff" stroke-width="7.5" d="M234 43 C233 45 232 47 231 48"/>
+<path class="s7" stroke="#eef7ff" stroke-width="5.6" d="M277 20 C262 53 226 126 256 109 C270 101 281 84 286 82"/>
+<path class="s8" stroke="#eef7ff" stroke-width="3.6" d="M235 61 C248 56 276 54 292 53"/>
+<path class="s9" stroke="#eef7ff" stroke-width="5.2" d="M286 82 C316 55 345 7 329 8 C312 8 296 57 277 111"/>
+<path class="s10" stroke="#eef7ff" stroke-width="5.6" d="M277 111 C292 85 318 49 325 64 C330 72 304 118 326 108 C337 104 345 90 355 78"/>
+<path class="s11" stroke="#eef7ff" stroke-width="5" d="M390 71 C388 50 356 66 348 91 C339 119 359 114 374 92 C382 81 387 73 392 63"/>
+<path class="s12" stroke="#eef7ff" stroke-width="5.9" d="M392 63 C382 87 367 124 397 104 C410 95 428 58 420 58 C411 57 408 75 420 75"/>
+<path class="s13" stroke="#eef7ff" stroke-width="5.2" d="M420 75 C433 74 443 61 448 67 C452 72 424 115 450 107 C465 102 480 88 492 77"/>
+<path class="s14" stroke="#eef7ff" stroke-width="5.8" d="M485 113 C496 87 534 9 545 10 C554 13 527 89 528 105 C550 73 597 11 610 8 C621 5 565 116 597 112 C613 110 630 91 641 84"/>
+<path class="s15" stroke="#5ce0d0" stroke-width="3.5" d="M488 136 C523 125 590 118 648 120"/>
+</g></g><g class="pen" opacity="0"><g transform="rotate(48) scale(.86)"><path d="M-6 -56Q-6 -60 -2 -60H2Q6 -60 6 -56V-21H-6Z" fill="#4f9df0" stroke="#bfe6ff" stroke-width="1.35"/><path d="M-6 -24H6V-20H-6Z" fill="#84fee6"/><path d="M0 0L-7 -13L-5 -19H5L7 -13Z" fill="#eaffff"/><path d="M0 0V-10" stroke="#134565" stroke-width="1.5"/><circle cy="-10" r="2" fill="#134565"/></g></g></g>
+      <text x="57" y="211" font-size="32" font-weight="400" letter-spacing=".1" fill="#c0d5ee">Software Engineering Undergraduate</text>
+    </g>
+    <rect x=".75" y=".75" width="1078.5" height="254.5" rx="17.5" stroke="#36516d" stroke-opacity=".7" stroke-width="1.5" fill="none"/>
+  </g>
+</svg>
