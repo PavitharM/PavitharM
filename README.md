@@ -6,32 +6,13 @@
 
 ## Tech stack and tools
 
-**Web and mobile**
-
 <p>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/web-1-static.svg"><img width="376" src="assets/web-1.svg" alt="JavaScript, TypeScript, React"></picture>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/web-2-static.svg"><img width="376" src="assets/web-2.svg" alt="Tailwind, Flutter, Expo"></picture>
-</p>
-
-**Backend and databases**
-
-<p>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/backend-1-static.svg"><img width="376" src="assets/backend-1.svg" alt="Python, Node.js, Express"></picture>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/backend-2-static.svg"><img width="376" src="assets/backend-2.svg" alt="FastAPI, MySQL, SQLite"></picture>
-</p>
-
-**Development and testing**
-
-<p>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/tools-1-static.svg"><img width="376" src="assets/tools-1.svg" alt="VS Code, Vite, npm"></picture>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/tools-2-static.svg"><img width="376" src="assets/tools-2.svg" alt="ESLint, pytest, PlatformIO"></picture>
-</p>
-
-**DevOps and deployment**
-
-<p>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/devops-1-static.svg"><img width="376" src="assets/devops-1.svg" alt="Git, GitHub, Docker"></picture>
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/devops-2-static.svg"><img width="376" src="assets/devops-2.svg" alt="Linux, Vercel, Cloudflare Pages"></picture>
+<picture>
+  <source media="(max-width: 760px) and (prefers-reduced-motion: reduce)" srcset="assets/stack-mobile-static.svg">
+  <source media="(max-width: 760px)" srcset="assets/stack-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/stack-static.svg">
+  <img width="100%" src="assets/stack.svg" alt="JavaScript, TypeScript, React, Tailwind, Flutter, Expo, Python, Node.js, Express, FastAPI, MySQL, SQLite, VS Code, Vite, npm, ESLint, pytest, PlatformIO, Git, GitHub, Docker, Linux, Vercel, Cloudflare Pages">
+</picture>
 </p>
 
 ## Commit activity
