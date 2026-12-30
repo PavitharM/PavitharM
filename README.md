@@ -1,4 +1,4 @@
-<h1><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/name-static.svg"><img src="assets/name-v2.svg" width="100%" alt="Pavithar M — Software Engineering Undergraduate"></picture></h1>
+<h1><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/pm-portrait-static.svg"><img src="assets/pm-portrait.svg" width="100%" alt="Pavithar M — Software Engineering Undergraduate. A smiling cartoon of Pavithar leans on the PM monogram."></picture></h1>
 
 **Hi, I’m Pavithar.** I study software engineering at [Sabaragamuwa University of Sri Lanka](https://www.sab.ac.lk/). I build web and mobile apps, from an [offline reader](https://github.com/PavitharM/PageMyna) for three languages to a [legal platform](https://github.com/PavitharM/LawLink_Consulatation) that connects clients with lawyers. I also explore wearable technology through [ElderGuard AI](https://github.com/PavitharM/ElderCare_Ai).
 
